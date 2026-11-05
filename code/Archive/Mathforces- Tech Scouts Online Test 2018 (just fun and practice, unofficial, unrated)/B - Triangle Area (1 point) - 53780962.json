@@ -1,0 +1,15 @@
+// Codeforces 1164 - B Triangle Area (1 point)
+// Contest: Mathforces: Tech Scouts Online Test 2018 (just fun and practice, unofficial, unrated)
+// Submission: 53780962
+// Verdict: Perfect result: 1 points
+
+{
+  "test1\n": [
+    "7"
+  ],
+  "internals$answersMetaData": {
+    "test1\n": {
+      "relativeTimeSeconds": 3346
+    }
+  }
+}

@@ -1,0 +1,15 @@
+// Codeforces 1164 - A Three Friends (1 point)
+// Contest: Mathforces: Tech Scouts Online Test 2018 (just fun and practice, unofficial, unrated)
+// Submission: 53780369
+// Verdict: Wrong answer on test 1
+
+{
+  "test1\n": [
+    "1"
+  ],
+  "internals$answersMetaData": {
+    "test1\n": {
+      "relativeTimeSeconds": 2898
+    }
+  }
+}
