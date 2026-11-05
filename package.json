@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "scripts": {
+    "export:nowcoder": "node tools/export-nowcoder-submissions.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.52.0"
+  }
+}
